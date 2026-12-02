@@ -1,0 +1,16 @@
+name: viral-ngs-nf
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - fastqc=0.12.1
+  - trimmomatic=0.39
+  - bowtie2=2.5.3
+  - samtools=1.19
+  - bcftools=1.19
+  - spades=3.15.5
+  - python=3.11
+  - mafft=7.520
+  - iqtree=2.3.6
+  - multiqc=1.21
+  - openjdk=17
